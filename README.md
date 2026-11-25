@@ -1,7 +1,7 @@
 # GDIM 31 Final: 2D
 ## Devlogs
 ### Milestone 1
-TODO.
+Talk about how your animator didn't do the attack animation because you had the wrong trigger.
 
 ### Milestone 2
 TODO.
