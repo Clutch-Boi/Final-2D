@@ -1,0 +1,2164 @@
+fileFormatVersion: 2
+guid: 5ef78ee77c1caa442b1fe3209bdd0a85
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4873351947125760742
+    second: teto_unity_sliced_sprite_atlas_0
+  - first:
+      213: 7269396549786180367
+    second: teto_unity_sliced_sprite_atlas_1
+  - first:
+      213: 5454375568997486707
+    second: teto_unity_sliced_sprite_atlas_2
+  - first:
+      213: 5621587283894857021
+    second: teto_unity_sliced_sprite_atlas_3
+  - first:
+      213: 2672946301887625894
+    second: teto_unity_sliced_sprite_atlas_4
+  - first:
+      213: -391895669592324792
+    second: teto_unity_sliced_sprite_atlas_5
+  - first:
+      213: -6765224689133592502
+    second: teto_unity_sliced_sprite_atlas_6
+  - first:
+      213: 7848900371627761822
+    second: teto_unity_sliced_sprite_atlas_7
+  - first:
+      213: -3768219304207835278
+    second: teto_unity_sliced_sprite_atlas_8
+  - first:
+      213: 3378771467876503900
+    second: teto_unity_sliced_sprite_atlas_9
+  - first:
+      213: -1147293348944039113
+    second: teto_unity_sliced_sprite_atlas_10
+  - first:
+      213: -585896047077097266
+    second: teto_unity_sliced_sprite_atlas_11
+  - first:
+      213: -890776412029053758
+    second: teto_unity_sliced_sprite_atlas_12
+  - first:
+      213: -8058299077331409326
+    second: teto_unity_sliced_sprite_atlas_13
+  - first:
+      213: 1398638137979178078
+    second: teto_unity_sliced_sprite_atlas_14
+  - first:
+      213: -973628355190728607
+    second: teto_unity_sliced_sprite_atlas_15
+  - first:
+      213: 4664755647105259841
+    second: teto_unity_sliced_sprite_atlas_16
+  - first:
+      213: 6251797639023817790
+    second: teto_unity_sliced_sprite_atlas_17
+  - first:
+      213: 7820234880270914850
+    second: teto_unity_sliced_sprite_atlas_18
+  - first:
+      213: 5357374355831264852
+    second: teto_unity_sliced_sprite_atlas_19
+  - first:
+      213: 5555954565574322413
+    second: teto_unity_sliced_sprite_atlas_20
+  - first:
+      213: -5114790187037105077
+    second: teto_unity_sliced_sprite_atlas_21
+  - first:
+      213: 4694425602915619532
+    second: teto_unity_sliced_sprite_atlas_22
+  - first:
+      213: 5637117620191162067
+    second: teto_unity_sliced_sprite_atlas_23
+  - first:
+      213: -8758739364894543609
+    second: teto_unity_sliced_sprite_atlas_24
+  - first:
+      213: -1302908439360216954
+    second: teto_unity_sliced_sprite_atlas_25
+  - first:
+      213: -5301523993340790854
+    second: teto_unity_sliced_sprite_atlas_26
+  - first:
+      213: 5001759193812200821
+    second: teto_unity_sliced_sprite_atlas_27
+  - first:
+      213: -937974178295574638
+    second: teto_unity_sliced_sprite_atlas_28
+  - first:
+      213: -7083554725583065848
+    second: teto_unity_sliced_sprite_atlas_29
+  - first:
+      213: 7870357587940959783
+    second: teto_unity_sliced_sprite_atlas_30
+  - first:
+      213: -1016977289402814924
+    second: teto_unity_sliced_sprite_atlas_31
+  - first:
+      213: 8831113696116823677
+    second: teto_unity_sliced_sprite_atlas_32
+  - first:
+      213: -5323500611148365205
+    second: teto_unity_sliced_sprite_atlas_33
+  - first:
+      213: -8563968315779108466
+    second: teto_unity_sliced_sprite_atlas_34
+  - first:
+      213: -1866066286998363878
+    second: teto_unity_sliced_sprite_atlas_35
+  - first:
+      213: -4156222039314605846
+    second: teto_unity_sliced_sprite_atlas_36
+  - first:
+      213: -3925869293089421416
+    second: teto_unity_sliced_sprite_atlas_37
+  - first:
+      213: 2307621505167084888
+    second: teto_unity_sliced_sprite_atlas_38
+  - first:
+      213: 6505531500300289104
+    second: teto_unity_sliced_sprite_atlas_39
+  - first:
+      213: 3391073453350215519
+    second: teto_unity_sliced_sprite_atlas_40
+  - first:
+      213: 7306200546316633136
+    second: teto_unity_sliced_sprite_atlas_41
+  - first:
+      213: 8963471466336027430
+    second: teto_unity_sliced_sprite_atlas_42
+  - first:
+      213: -8190666922399157335
+    second: teto_unity_sliced_sprite_atlas_43
+  - first:
+      213: 4957928537797768723
+    second: teto_unity_sliced_sprite_atlas_44
+  - first:
+      213: -8891027057365346076
+    second: teto_unity_sliced_sprite_atlas_45
+  - first:
+      213: -8386904305112501119
+    second: teto_unity_sliced_sprite_atlas_46
+  - first:
+      213: 7161238406646543926
+    second: teto_unity_sliced_sprite_atlas_47
+  - first:
+      213: -5857060986800102083
+    second: teto_unity_sliced_sprite_atlas_48
+  - first:
+      213: 4117430513263854457
+    second: teto_unity_sliced_sprite_atlas_49
+  - first:
+      213: 4477260623657673369
+    second: teto_unity_sliced_sprite_atlas_50
+  - first:
+      213: 1363396573021819183
+    second: teto_unity_sliced_sprite_atlas_51
+  - first:
+      213: 2272127781952957486
+    second: teto_unity_sliced_sprite_atlas_52
+  - first:
+      213: -8006456210925463514
+    second: teto_unity_sliced_sprite_atlas_53
+  - first:
+      213: -8463923697098862206
+    second: teto_unity_sliced_sprite_atlas_54
+  - first:
+      213: 3883470734585462475
+    second: teto_unity_sliced_sprite_atlas_55
+  - first:
+      213: 2029252821467158255
+    second: teto_unity_sliced_sprite_atlas_56
+  - first:
+      213: 2532990996082152083
+    second: teto_unity_sliced_sprite_atlas_57
+  - first:
+      213: -7816615918950642614
+    second: teto_unity_sliced_sprite_atlas_58
+  - first:
+      213: -9213588372412349811
+    second: teto_unity_sliced_sprite_atlas_59
+  - first:
+      213: -5027096950687036754
+    second: teto_unity_sliced_sprite_atlas_60
+  - first:
+      213: 4198018371268522649
+    second: teto_unity_sliced_sprite_atlas_61
+  - first:
+      213: -7185450276016037529
+    second: teto_unity_sliced_sprite_atlas_62
+  - first:
+      213: -4447929213425665511
+    second: teto_unity_sliced_sprite_atlas_63
+  - first:
+      213: -8653604676811796737
+    second: teto_unity_sliced_sprite_atlas_64
+  - first:
+      213: 4103253252080499496
+    second: teto_unity_sliced_sprite_atlas_65
+  - first:
+      213: 5131527260142670365
+    second: teto_unity_sliced_sprite_atlas_66
+  - first:
+      213: -1306166824707011963
+    second: teto_unity_sliced_sprite_atlas_67
+  - first:
+      213: 54982313304273153
+    second: teto_unity_sliced_sprite_atlas_68
+  - first:
+      213: -7575999192131641926
+    second: teto_unity_sliced_sprite_atlas_69
+  - first:
+      213: -1395923918106426707
+    second: teto_unity_sliced_sprite_atlas_70
+  - first:
+      213: -3402911261295418533
+    second: teto_unity_sliced_sprite_atlas_71
+  - first:
+      213: -6304952991984799854
+    second: teto_unity_sliced_sprite_atlas_72
+  - first:
+      213: 7227967129832382568
+    second: teto_unity_sliced_sprite_atlas_73
+  - first:
+      213: 8373699397795926074
+    second: teto_unity_sliced_sprite_atlas_74
+  - first:
+      213: -5234925311250088062
+    second: teto_unity_sliced_sprite_atlas_75
+  - first:
+      213: 7716103348255099606
+    second: teto_unity_sliced_sprite_atlas_76
+  - first:
+      213: -3345094112034154352
+    second: teto_unity_sliced_sprite_atlas_77
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 792
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d5c1669306e5cb0800000000000000
+      internalID: -4873351947125760742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 792
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b9479a5a512e460800000000000000
+      internalID: 7269396549786180367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_2
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 792
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3701aa57ea5d1bb40800000000000000
+      internalID: 5454375568997486707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_3
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 792
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3de76aa9d3e30e40800000000000000
+      internalID: 5621587283894857021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 792
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aab4bbef76381520800000000000000
+      internalID: 2672946301887625894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_5
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 792
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8458fe007f4bf8af0800000000000000
+      internalID: -391895669592324792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_6
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 792
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a406d7a2df71d12a0800000000000000
+      internalID: -6765224689133592502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_7
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 792
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90ed408d45ecec60800000000000000
+      internalID: 7848900371627761822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c2ad92bd8a6a164ea081ae556e19c51
+      internalID: -3768219304207835278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_9
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 704
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 442007c89b89eb043add97f4e64691c3
+      internalID: 3378771467876503900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_10
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 704
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ef3ebb5f28eef24981baf9ba1931d6d
+      internalID: -1147293348944039113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_11
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 704
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b42b160ea0566bc4aa666ef1bf659e73
+      internalID: -585896047077097266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_12
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 704
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3de026998f3312b46ac1c5cb57ef1ee4
+      internalID: -890776412029053758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_13
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 704
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12f58dd3333b886409f04b2a8a069af5
+      internalID: -8058299077331409326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_14
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 704
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 970aca68f79f51f4e97eb5233d7f2ee0
+      internalID: 1398638137979178078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_15
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 704
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91b7b05c953f8a649aed3e3b1fe86827
+      internalID: -973628355190728607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 616
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1858a9ea9e1f2824c978d31d7ce791d5
+      internalID: 4664755647105259841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_17
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 616
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b392e2b4a2a7e9045b41eb4afe7661f4
+      internalID: 6251797639023817790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_18
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 616
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 721d3d64dc2e9bc4082801ee9f802e31
+      internalID: 7820234880270914850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_19
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 616
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68b03122ac1d2ab46b751696786c7f28
+      internalID: 5357374355831264852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_20
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 616
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c289dc818a15c54a941183614655ec3
+      internalID: 5555954565574322413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_21
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 616
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccf2f118130742b48a0e4cbf1f9a9579
+      internalID: -5114790187037105077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_22
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 616
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fe7169f3e9f563459f88ac3a7bf0a36
+      internalID: 4694425602915619532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_23
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 616
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3145fe473a36a864dbee683bbe8a5232
+      internalID: 5637117620191162067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 528
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8d6f2ec3d8451f4f8f5f5d74fd1a360
+      internalID: -8758739364894543609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_25
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 528
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67aa510030501be43a11c1d8350e97e1
+      internalID: -1302908439360216954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_26
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 528
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e39cef4338b08d34598ca19cbe8f84b4
+      internalID: -5301523993340790854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_27
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 528
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8dff5f9231ccba47bf0efe055d0f262
+      internalID: 5001759193812200821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_28
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 528
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caa9a0d3b31a2224183c716edc9b41ed
+      internalID: -937974178295574638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_29
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 528
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b97a55a744ee08d40b6e362959aa540b
+      internalID: -7083554725583065848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_30
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 528
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f0b07c3a3e0a794cbb199fce34def49
+      internalID: 7870357587940959783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_31
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 528
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4dbabab0bd3715448e4da374f6a65e9
+      internalID: -1016977289402814924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a29f2b2442ed0cf42a1389b7ecedc248
+      internalID: 8831113696116823677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_33
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 440
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ca445672964a5547bf3b544536c1e74
+      internalID: -5323500611148365205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_34
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 440
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02cc1eddb49b88547b329a9bbc8b1aaf
+      internalID: -8563968315779108466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_35
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 440
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cd2e2100cc0f4241a2be2bc1a84106a
+      internalID: -1866066286998363878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_36
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 440
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8592550c16f1da4fbac11acee03aa09
+      internalID: -4156222039314605846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_37
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 440
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a894079463927304f83066478947155e
+      internalID: -3925869293089421416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_38
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 440
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1ed3ffdb37aaf6498f5458c48e53821
+      internalID: 2307621505167084888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_39
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 440
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b6bcc12411c9f0418a4aff38a0bd200
+      internalID: 6505531500300289104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 512d360c3c382c74ea077da0cafa8d64
+      internalID: 3391073453350215519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_41
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 352
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8b5d768ab6396a40a4196992ec48959
+      internalID: 7306200546316633136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_42
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 352
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dde9645f9fa9abc4ba8c59dff94f63c7
+      internalID: 8963471466336027430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_43
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 352
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2742c33a076b1c4ba38e6d40fcb805f
+      internalID: -8190666922399157335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_44
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 352
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62cc28bf2bcef89489da51adf2454f6a
+      internalID: 4957928537797768723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_45
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 352
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97784095aefca3c409f88e5b9e0568e5
+      internalID: -8891027057365346076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_46
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 352
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df046fd6bc40a344e848b83b5f2b929c
+      internalID: -8386904305112501119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_47
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 352
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd34fca831d6fad479e4d92ed45cc20b
+      internalID: 7161238406646543926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 264
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d3d662cbb132e64ca7f1859088009d7
+      internalID: -5857060986800102083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_49
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 264
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ea28e855182fad4985ddfb2ebecdfb4
+      internalID: 4117430513263854457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_50
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 264
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6577e4791c23eed4190d189619a543c0
+      internalID: 4477260623657673369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_51
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 264
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b96384eabec5664f96f7134db628436
+      internalID: 1363396573021819183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_52
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 264
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30778724c4367354ea6ec4f2183f8784
+      internalID: 2272127781952957486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_53
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 264
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45fb38f184e936f4db8df1d1b15aa93f
+      internalID: -8006456210925463514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_54
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 264
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 617b568b45192e04aa2afbed099cfd1b
+      internalID: -8463923697098862206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_55
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 264
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60c6bf6a7b392b346bd58de65892975b
+      internalID: 3883470734585462475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf8cd9fd34551974d8f6713901c39dcd
+      internalID: 2029252821467158255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_57
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 176
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4838a6c80f94a084bb1e6924b3139d58
+      internalID: 2532990996082152083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_58
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 176
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68da6a0eb24cd0940bc794c567c3c0de
+      internalID: -7816615918950642614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_59
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 176
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 086642ad95554ec419a35e2fc5b85e1a
+      internalID: -9213588372412349811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_60
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 176
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cff06a2fddd557c429e8e6ca8efa6306
+      internalID: -5027096950687036754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_61
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 176
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5146808a5997ffd49b9eef533566f488
+      internalID: 4198018371268522649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_62
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 176
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c4ef59569852574e9ec0823a0f32ca8
+      internalID: -7185450276016037529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_63
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 176
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25ce0a1f136d3fd4fbc5830448304b5c
+      internalID: -4447929213425665511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_64
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 88
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 330b95283537f2b4c8b6d883698927af
+      internalID: -8653604676811796737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_65
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 88
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5a07cf6cd0538744bae6647614e08cd
+      internalID: 4103253252080499496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_66
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 88
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bfba447ed440f54e83ec495a8ee90fd
+      internalID: 5131527260142670365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_67
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 88
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc713a6ecde743949922e742f8b4872d
+      internalID: -1306166824707011963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_68
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 88
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88942fefa533bf041a2dab5d4b5d1c1a
+      internalID: 54982313304273153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_69
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 88
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c8db9e6204febb438956d9c1608ce3c
+      internalID: -7575999192131641926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_70
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 88
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16fffb45714177d47af5304847d273d4
+      internalID: -1395923918106426707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_71
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 88
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a16f9076f05d48649a8fe9ad172413eb
+      internalID: -3402911261295418533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28af762edc69bee45855334ac777e2ac
+      internalID: -6304952991984799854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_73
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 0
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b3f2f1398dd6a04f9c75d486d41e1e9
+      internalID: 7227967129832382568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_74
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db0882cd8742f7946a7966260cda71a5
+      internalID: 8373699397795926074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_75
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 0
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 786128d93691a934e8998eff990d755f
+      internalID: -5234925311250088062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_76
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d377e8a0edfba7e48bff279ffca96e80
+      internalID: 7716103348255099606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: teto_unity_sliced_sprite_atlas_77
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 0
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a15373bee3e714247b97ee40ecc0dbf3
+      internalID: -3345094112034154352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2fc590bda3b0b2e4c83bfaaed005a6ba
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: False
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":10.0},"gridSpriteSize":{"x":88.0,"y":88.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      teto_unity_sliced_sprite_atlas_0: -4873351947125760742
+      teto_unity_sliced_sprite_atlas_1: 7269396549786180367
+      teto_unity_sliced_sprite_atlas_10: -1147293348944039113
+      teto_unity_sliced_sprite_atlas_11: -585896047077097266
+      teto_unity_sliced_sprite_atlas_12: -890776412029053758
+      teto_unity_sliced_sprite_atlas_13: -8058299077331409326
+      teto_unity_sliced_sprite_atlas_14: 1398638137979178078
+      teto_unity_sliced_sprite_atlas_15: -973628355190728607
+      teto_unity_sliced_sprite_atlas_16: 4664755647105259841
+      teto_unity_sliced_sprite_atlas_17: 6251797639023817790
+      teto_unity_sliced_sprite_atlas_18: 7820234880270914850
+      teto_unity_sliced_sprite_atlas_19: 5357374355831264852
+      teto_unity_sliced_sprite_atlas_2: 5454375568997486707
+      teto_unity_sliced_sprite_atlas_20: 5555954565574322413
+      teto_unity_sliced_sprite_atlas_21: -5114790187037105077
+      teto_unity_sliced_sprite_atlas_22: 4694425602915619532
+      teto_unity_sliced_sprite_atlas_23: 5637117620191162067
+      teto_unity_sliced_sprite_atlas_24: -8758739364894543609
+      teto_unity_sliced_sprite_atlas_25: -1302908439360216954
+      teto_unity_sliced_sprite_atlas_26: -5301523993340790854
+      teto_unity_sliced_sprite_atlas_27: 5001759193812200821
+      teto_unity_sliced_sprite_atlas_28: -937974178295574638
+      teto_unity_sliced_sprite_atlas_29: -7083554725583065848
+      teto_unity_sliced_sprite_atlas_3: 5621587283894857021
+      teto_unity_sliced_sprite_atlas_30: 7870357587940959783
+      teto_unity_sliced_sprite_atlas_31: -1016977289402814924
+      teto_unity_sliced_sprite_atlas_32: 8831113696116823677
+      teto_unity_sliced_sprite_atlas_33: -5323500611148365205
+      teto_unity_sliced_sprite_atlas_34: -8563968315779108466
+      teto_unity_sliced_sprite_atlas_35: -1866066286998363878
+      teto_unity_sliced_sprite_atlas_36: -4156222039314605846
+      teto_unity_sliced_sprite_atlas_37: -3925869293089421416
+      teto_unity_sliced_sprite_atlas_38: 2307621505167084888
+      teto_unity_sliced_sprite_atlas_39: 6505531500300289104
+      teto_unity_sliced_sprite_atlas_4: 2672946301887625894
+      teto_unity_sliced_sprite_atlas_40: 3391073453350215519
+      teto_unity_sliced_sprite_atlas_41: 7306200546316633136
+      teto_unity_sliced_sprite_atlas_42: 8963471466336027430
+      teto_unity_sliced_sprite_atlas_43: -8190666922399157335
+      teto_unity_sliced_sprite_atlas_44: 4957928537797768723
+      teto_unity_sliced_sprite_atlas_45: -8891027057365346076
+      teto_unity_sliced_sprite_atlas_46: -8386904305112501119
+      teto_unity_sliced_sprite_atlas_47: 7161238406646543926
+      teto_unity_sliced_sprite_atlas_48: -5857060986800102083
+      teto_unity_sliced_sprite_atlas_49: 4117430513263854457
+      teto_unity_sliced_sprite_atlas_5: -391895669592324792
+      teto_unity_sliced_sprite_atlas_50: 4477260623657673369
+      teto_unity_sliced_sprite_atlas_51: 1363396573021819183
+      teto_unity_sliced_sprite_atlas_52: 2272127781952957486
+      teto_unity_sliced_sprite_atlas_53: -8006456210925463514
+      teto_unity_sliced_sprite_atlas_54: -8463923697098862206
+      teto_unity_sliced_sprite_atlas_55: 3883470734585462475
+      teto_unity_sliced_sprite_atlas_56: 2029252821467158255
+      teto_unity_sliced_sprite_atlas_57: 2532990996082152083
+      teto_unity_sliced_sprite_atlas_58: -7816615918950642614
+      teto_unity_sliced_sprite_atlas_59: -9213588372412349811
+      teto_unity_sliced_sprite_atlas_6: -6765224689133592502
+      teto_unity_sliced_sprite_atlas_60: -5027096950687036754
+      teto_unity_sliced_sprite_atlas_61: 4198018371268522649
+      teto_unity_sliced_sprite_atlas_62: -7185450276016037529
+      teto_unity_sliced_sprite_atlas_63: -4447929213425665511
+      teto_unity_sliced_sprite_atlas_64: -8653604676811796737
+      teto_unity_sliced_sprite_atlas_65: 4103253252080499496
+      teto_unity_sliced_sprite_atlas_66: 5131527260142670365
+      teto_unity_sliced_sprite_atlas_67: -1306166824707011963
+      teto_unity_sliced_sprite_atlas_68: 54982313304273153
+      teto_unity_sliced_sprite_atlas_69: -7575999192131641926
+      teto_unity_sliced_sprite_atlas_7: 7848900371627761822
+      teto_unity_sliced_sprite_atlas_70: -1395923918106426707
+      teto_unity_sliced_sprite_atlas_71: -3402911261295418533
+      teto_unity_sliced_sprite_atlas_72: -6304952991984799854
+      teto_unity_sliced_sprite_atlas_73: 7227967129832382568
+      teto_unity_sliced_sprite_atlas_74: 8373699397795926074
+      teto_unity_sliced_sprite_atlas_75: -5234925311250088062
+      teto_unity_sliced_sprite_atlas_76: 7716103348255099606
+      teto_unity_sliced_sprite_atlas_77: -3345094112034154352
+      teto_unity_sliced_sprite_atlas_8: -3768219304207835278
+      teto_unity_sliced_sprite_atlas_9: 3378771467876503900
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

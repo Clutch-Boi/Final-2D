@@ -5,6 +5,7 @@ public class Player : MonoBehaviour
 {
     [SerializeField] private GameObject _kickLeft;
     [SerializeField] private GameObject _kickRight;
+    private GameObject player;
     [SerializeField] private GameController _gameController;
     [SerializeField] private Rigidbody2D _rigidbody;
     [SerializeField] private Animator _animator;
@@ -26,14 +27,15 @@ public class Player : MonoBehaviour
     // Set animation parameters 
     private void Update()
     {
-       
+
+        _animator.SetBool("run", Input.GetAxis("Horizontal") != 0);
         _rigidbody.linearVelocity = new Vector2(
             Input.GetAxis("Horizontal") * _speed,
             _rigidbody.linearVelocity.y
         );
-
-    
-        if (Input.GetKey(KeyCode.Space) && _isGrounded)
+        
+            _animator.SetBool("isgrounded", _isGrounded);
+        if ((Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.UpArrow)) && _isGrounded)
         {
             _isGrounded = false;
 
@@ -41,10 +43,12 @@ public class Player : MonoBehaviour
                 _rigidbody.linearVelocity.x,
                 _jump
             );
+            _animator.SetTrigger("jump");
+            
         }
 
         _attackTime -= Time.deltaTime;
-        if (Input.GetKey(KeyCode.LeftShift) && _attackTime <= 0.0f)
+        if (Input.GetKey(KeyCode.Space) && _attackTime <= 0.0f)
         {
             Kick();
         }
@@ -65,11 +69,11 @@ public class Player : MonoBehaviour
     // ------------------------------------------------------------------------
     private void Kick()
     {
+        
         // Set animation parameter.
         {
             _attackTime = _attackCooldown;
-            _animator.SetTrigger("attack");
-
+            _animator.SetTrigger("kick");
             if (_facingLeft)
             {
                 _kickLeft.SetActive(true);
