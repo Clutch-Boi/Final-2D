@@ -5,7 +5,7 @@ using UnityEngine.UIElements;
 public class KickAttack : MonoBehaviour
 {
     [SerializeField] public float _lifetime = 0.1f;
-    [SerializeField] private Vector3 _kickAmount = Vector3.up;
+    [SerializeField] private Vector3 _kickAmount = Vector3.right;
 
     [SerializeField] private float _lifeTimer;
     // Add a member variable to represent the timer.
@@ -31,7 +31,7 @@ public class KickAttack : MonoBehaviour
     // Use a built-in Unity collision detection method...
     // Check if the colliding object has a Kickable component-
     //      if so, Kick it!
-    private void OnCollisionEnter2D(Collision2D collision)
+    private void OnTriggerEnter2D(Collider2D collision)
     {
         Kickable kickable = collision.gameObject.GetComponent<Kickable>();
         if( kickable != null)
