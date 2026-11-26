@@ -2819,8 +2819,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b88c24453a55b467d8fc28723d19ea15, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HUD
-  _checklistParent: {fileID: 435332887}
+  _checklistParent: {fileID: 597805877}
   _checklistItemPrefab: {fileID: 0}
+  ChecklistItemUI: {fileID: 0}
+  _timerText: {fileID: 597781526}
 --- !u!1 &629295606
 GameObject:
   m_ObjectHideFlags: 0
