@@ -1,4 +1,5 @@
 using UnityEngine;
+using static UnityEditor.Progress;
 
 // Add an enum to represent an item's rarity.
 
@@ -27,7 +28,7 @@ public class Kickable : MonoBehaviour
         _rigidbody.AddForce(force, ForceMode2D.Impulse);
         Debug.Log(force);
         // Let the GameController know this object was kicked.
-        _gameController.Kicked();
+        _gameController.Kicked(this);
     }
 
     // ------------------------------------------------------------------------

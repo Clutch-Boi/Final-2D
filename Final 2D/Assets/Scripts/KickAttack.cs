@@ -5,7 +5,7 @@ using UnityEngine.UIElements;
 public class KickAttack : MonoBehaviour
 {
     [SerializeField] public float _lifetime = 0.1f;
-    [SerializeField] private Vector3 _kickAmount = Vector3.right;
+    [SerializeField] private Vector3 _kickAmount = Vector3.up;
 
     [SerializeField] private float _lifeTimer;
     // Add a member variable to represent the timer.

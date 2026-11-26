@@ -19,7 +19,7 @@ public class HUD : MonoBehaviour
         foreach (GameObject item in items)
         {
             ChecklistItemUI newItem = Instantiate( ChecklistItemUI, _checklistParent);
-            _checklistItems.Add(newItem);
+            _checklistItems.Add(newItem);         
             newItem.SetItem(item);
         }
         // For every entry in 'items',
