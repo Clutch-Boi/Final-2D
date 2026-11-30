@@ -9,11 +9,12 @@ TODO.
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
-TODO.
+Playtest report for Yahir:
+It was very cool to play a 3d game. I like how you decorated the terrain it looks very nice. You seem to all of the requirements as well! 
 
 #### Report 2
-TODO.
-
+Playtest for Xueyi:
+I didn't find any issues with your game. It appears that all of the features are here, and I really liked the way you decorated.
 ### Milestone 2
 #### Report 1
 TODO.
