@@ -6,6 +6,9 @@ public class HUD : MonoBehaviour
 {
     [SerializeField] private Transform _checklistParent;
     [SerializeField] private ChecklistItemUI _checklistItemPrefab;
+    [SerializeField] private TMP_Text _commonPointsText;
+    [SerializeField] private TMP_Text _uncommonPointsText;
+    [SerializeField] private TMP_Text _rarePointsText;
     // Add member variables for all of the Text you'll need to update.
     [SerializeField] private ChecklistItemUI ChecklistItemUI;
     [SerializeField] private TMP_Text _timerText;

@@ -94,6 +94,20 @@ public class GameController : MonoBehaviour
     public void Kicked(Kickable item)
     {
         _hud.KickedItem(item.gameObject);
+        switch (item.ItemRarity)
+        {
+            case Rarity.common:
+                _commonPoints++;
+                break;
+            case Rarity.uncommon:
+                _uncommonPoints++;
+                break;
+            case Rarity.rare:
+                _rarePoints++;
+                break;
+
+        }
+       _hud.UpdatePointsText(_commonPoints, _uncommonPoints, _rarePoints);
         // Use a switch statement.
         // Based on the rarity of the object kicked, change the number of points
         //      for that rarity category.

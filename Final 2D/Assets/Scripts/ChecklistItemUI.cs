@@ -21,8 +21,8 @@ public class ChecklistItemUI : MonoBehaviour
     // ------------------------------------------------------------------------
     public void FoundItem ()
     {
-        // Change our checkbox sprite to the filled checkbox version.
-        Debug.Log("FoundItem called!");
+        // Change our checkbox sprite to the filled checkbox version
+
         _checkImage.sprite = _filledCheckSprite; 
     }
 }

@@ -14,12 +14,11 @@ public class Kickable : MonoBehaviour
     [SerializeField] private Rigidbody2D _rigidbody;
     [SerializeField] private GameObject _explosionVfxPrefab;
     // Add a member variable to represent this item's rarity.
-    public class itemRarity
-    {
-        private Rarity _rarity;
-    }
+    [SerializeField] private Rarity _rarity;
+    [SerializeField] private AudioClip _exposionSFX;
     private bool _wasKicked;
     private GameController _gameController;
+    public Rarity ItemRarity => _rarity;
 
     // ------------------------------------------------------------------------
     // You don't need to code in this method :)
@@ -54,11 +53,12 @@ public class Kickable : MonoBehaviour
     // ------------------------------------------------------------------------
     private void Explode()
     {
-        //SpriteRenderer explosion = Instantiate(_explosionVfxPrefab, );
-        //explosion.transform.position = transform.position;
-        //explosion.gameObject.SetActive(true);
-        // Create the explosion VFX.
-
+        GameObject explosion = Instantiate(_explosionVfxPrefab, transform.position, transform.rotation);
+        explosion.transform.position = transform.position;
+        explosion.gameObject.SetActive(true);
+        //Create the explosion VFX.
+        
+        Destroy(explosion, 0.8f);
         // Destroy this item.
         gameObject.SetActive(false);
     }
