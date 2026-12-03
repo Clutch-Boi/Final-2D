@@ -75,9 +75,15 @@ public class GameController : MonoBehaviour
     {
         SetGameEnabled(false);
 
+        int finalPoints = _commonPoints + (_uncommonPoints * 2) + (_rarePoints * 3);
+
+        _gameOverUI.Activate(_commonPoints, _uncommonPoints, _rarePoints, finalPoints);
+        
         // Calculate the player's total points.
 
         // Tell the GameOverUI.
+        
+        _gameOverUI.Activate(_commonPoints, _uncommonPoints, _rarePoints, finalPoints);
     }
 
     // ------------------------------------------------------------------------

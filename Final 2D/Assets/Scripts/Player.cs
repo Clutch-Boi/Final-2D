@@ -48,7 +48,7 @@ public class Player : MonoBehaviour
         }
 
         _attackTime -= Time.deltaTime;
-        if (Input.GetKey(KeyCode.Space) && _attackTime <= 0.0f)
+        if (Input.GetKeyDown(KeyCode.Space) && _attackTime <= 0.0f)
         {
             Kick();
         }
