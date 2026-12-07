@@ -23,8 +23,8 @@ Playtest report for Yahir:
 I really liked your decoration it was a nice enclosed area which didn't encourage me to run off to somewhere that isn't part of the game. If I was to change one thing about your game I would move the timer to the right side of the screen so it doesn't clash with the UI that displays the amount of common, uncommon, and rare items.
 
 #### Report 2
-TODO.
-
+Playtest report for Blazer(discord ID):
+I liked the design of your game and I liked all of the objects you used. I ended up using 2 of the same sprites for my objects! Also everything seems to be working just fine which I would say is a tad more important than everything else mentioned. 
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)
 - [Ninja cat sprites](https://opengameart.org/content/cat-fighter-sprite-sheet)
