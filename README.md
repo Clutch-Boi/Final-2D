@@ -19,7 +19,8 @@ Playtest for Xueyi:
 I didn't find any issues with your game. It appears that all of the features are here, and I really liked the way you decorated.
 ### Milestone 2
 #### Report 1
-TODO.
+Playtest report for Yahir:
+I really liked your decoration it was a nice enclosed area which didn't encourage me to run off to somewhere that isn't part of the game. If I was to change one thing about your game I would move the timer to the right side of the screen so it doesn't clash with the UI that displays the amount of common, uncommon, and rare items.
 
 #### Report 2
 TODO.
